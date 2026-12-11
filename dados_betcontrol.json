@@ -1,0 +1,11 @@
+{
+    "nome": "Usuário",
+    "apostas": [
+        {
+            "tipo": "simples",
+            "descricao": "cavalo",
+            "valor": 312.0,
+            "ganhou": false
+        }
+    ]
+}
